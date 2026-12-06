@@ -55,3 +55,21 @@ Running 51 tests using 1 worker
   ✓  51 [관리자 화면] › test/admin-pages.test.ts:173:1 › 관리자 로그아웃 (1.3s)
 
   51 passed (4.7m)
+
+
+# 접근성 검사 결과 (axe, WCAG 2 A/AA)
+
+## 접근성 › /: 심각(critical) 접근성 위반이 없다
+serious color-contrast (20곳): Elements must meet minimum color contrast ratio thresholds
+
+## 접근성 › /login: 심각(critical) 접근성 위반이 없다
+serious color-contrast (3곳): Elements must meet minimum color contrast ratio thresholds
+
+## 접근성 › /notice: 심각(critical) 접근성 위반이 없다
+serious color-contrast (13곳): Elements must meet minimum color contrast ratio thresholds
+
+## 접근성 › /faq: 심각(critical) 접근성 위반이 없다
+serious color-contrast (14곳): Elements must meet minimum color contrast ratio thresholds
+
+## 접근성 › /fair: 심각(critical) 접근성 위반이 없다
+serious color-contrast (15곳): Elements must meet minimum color contrast ratio thresholds
