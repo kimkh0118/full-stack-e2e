@@ -130,7 +130,7 @@ test.describe('접근성', () => {
             const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
             const summary = result.violations.map((v) => `${v.impact} ${v.id} (${v.nodes.length}곳): ${v.help}`);
             await testInfo.attach('axe 결과', { body: summary.join('\n') || '위반 없음', contentType: 'text/plain' });
-            // 색 대비(serious)는 거의 모든 화면에 있어서 보고서에 따로 적었다. (A-8)
+            // 색 대비(serious)는 거의 모든 화면에 있어서 critical만 실패로 본다.
             expect(result.violations.filter((v) => v.impact === 'critical').map((v) => v.id)).toEqual([]);
         });
     }

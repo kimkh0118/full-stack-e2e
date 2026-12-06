@@ -280,7 +280,7 @@ test('6. 관리자가 2차 점수를 올리고 최종 선발하면 지원자가 
     // 원서 관리 → 추가 기능 → '2차 전형 점수 입력하기' 창에서 양식을 받는다.
     await adminPage.goto('/form');
     await adminPage.getByText('추가 기능', { exact: true }).click();
-    // 창이 열릴 때 양식을 미리 받아 두고, 다 받기 전에 다운로드 버튼을 누르면 아무 반응이 없다. (보고서 A-9)
+    // 창이 열릴 때 양식을 미리 받아 두고, 다 받기 전에 다운로드 버튼을 누르면 아무 반응이 없다.
     // 그래서 양식 응답이 온 다음에 누른다.
     const format = adminPage.waitForResponse((r) => r.url().endsWith('/second-round/format'));
     await adminPage.getByText('2차 전형 점수 입력하기', { exact: true }).click();
