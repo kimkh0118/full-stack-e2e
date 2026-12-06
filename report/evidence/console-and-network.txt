@@ -1,0 +1,128 @@
+## 9. 지원자와 관리자가 로그아웃하면 다시 인증이 필요하다
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: Access to XMLHttpRequest at 'http://localhost:4566/maru-s3-test-bucket/string/identification-picture/(uuid)?(서명 쿼리 생략)' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+[지원자] console: Failed to load resource: net::ERR_FAILED
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: Permissions policy violation: unload is not allowed in this document.
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] 404 GET /api/forms/status
+[지원자] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "true" 
+[관리자] console: Warning: Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.%s 
+Check the render method of `ReceiveStatusChangeModal`.  
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "true" 
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[지원자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+## 관리자 로그아웃
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "true" 
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.%s true $active $active true $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "true" 
+[관리자] console: Warning: Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.%s 
+Check the render method of `Grade`.  
+[관리자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: Warning: Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.%s 
+Check the render method of `NoticeList`.  
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: Warning: Each child in a list should have a unique "key" prop.%s%s See https://reactjs.org/link/warning-keys for more information.%s 
+Check the render method of `NoticeList`.  
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[방문자] console: The pseudo class ":first-child" is potentially unsafe when doing server-side rendering. Try changing it to ":first-of-type".
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 
+[관리자] console: Warning: Received `%s` for a non-boolean attribute `%s`.
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}.
+If you used to conditionally omit it with %s={condition && value}, pass %s={condition ? value : undefined} instead.%s false $active $active false $active $active $active 
+[관리자] console: Warning: Invalid attribute name: `%s`%s $active 
+[관리자] console: Warning: Prop `%s` did not match. Server: %s Client: %s%s $active "undefined" "false" 

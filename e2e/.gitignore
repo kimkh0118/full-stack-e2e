@@ -1,0 +1,4 @@
+.env.admissions.local
+node_modules/
+test-results/
+playwright-report/

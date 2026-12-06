@@ -61,3 +61,14 @@ Playwright 또는 다른 Chromium 기반 WebDriver를 사용해 E2E 테스트 �
 - 테스트 결과와 증거 자료
 - 최종 검증 보고서
 
+
+---
+
+## 제출 내용
+
+| 제출물 | 위치 |
+|---|---|
+| E2E 테스트 환경과 코드 | [`e2e/`](./e2e) |
+| 재현 가능한 실행 방법 | [`e2e/README.md`](./e2e/README.md) |
+| 테스트 결과와 증거 자료 | [`report/evidence/`](./report/evidence) |
+| 최종 검증 보고서 | [`report/검증-보고서.md`](./report/검증-보고서.md) |
